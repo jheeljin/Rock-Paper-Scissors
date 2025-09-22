@@ -30,10 +30,3 @@ Using OpenCV, the webcam input is read in frame by frame. The mediapipe library'
 
 *This algorithm works by counting the number of fingers that are open. For rock, this would be zero. This scissors, this would be two fingers. And finally, for paper, this would be 5 fingers. The number of fingers is counted by checking the y-coordinate of different finger segments. If the fingertip is below the middle of the same finger, it is considers closed. Hence, it does not count towards the number of open fingers. For the thumb, the x-coordinate is used. The limitation of this strategy is that the palm needs to face the camera in order for the open fingers to be counted properly. 
 
-## Author
-
-Chetan Nair - chetan.r.nair@gmail.com
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE.md file for details
